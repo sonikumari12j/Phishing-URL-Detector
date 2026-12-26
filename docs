@@ -1,0 +1,24 @@
+# Phishing URL Detector 🔐
+
+A cybersecurity project that detects phishing URLs using rule-based analysis and machine learning.
+
+## Features
+- URL risk scoring
+- Suspicious keyword detection
+- HTTPS validation
+- Machine learning classification
+- Web interface using Flask
+
+## Tech Stack
+Python, Flask, Pandas, Scikit-learn
+
+## How to Run
+
+pip install flask pandas scikit-learn
+python app.py
+
+Then open:
+http://127.0.0.1:5000
+
+## Purpose
+Demonstrates phishing detection techniques used in real-world cybersecurity systems.
